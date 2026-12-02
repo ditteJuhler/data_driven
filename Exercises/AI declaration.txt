@@ -1,0 +1,14 @@
+## DECLARATION OF USE OF GENERATIVE AI
+
+We have used generative AI tools for the exercises. We have used GitHub Copilot and Claude.
+
+GitHub Copilot has mainly been used for debugging purposes, e.g. to understand error codes which might occur when running faulty code. This was often used after a code structure had been drafted, but the finishing touches needed to be finessed.
+It has also been used to generate better structure in the code, where the initial draft might have been inefficient or too messy.
+When Copilot has been used for longer sequences, it is mentioned.
+Copilot and Claude has been used for most plotting codes and movie generations. This is also stated in each exercise when relevant.
+
+Generally the overall structure of the code, and all the initial drafts have been written manually, and Copilot has sometimes been used to debug or restructure.
+
+Claude has been used to better understand the methods and theory used in the exercises. It has helped get a better overview of the meaning behind the methods and the usecases.
+It has not written any text that appears in the exercises, however it has been used as a sparing partner, to better understand the theory.
+
