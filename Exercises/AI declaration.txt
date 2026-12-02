@@ -10,5 +10,10 @@ Copilot and Claude has been used for most plotting codes and movie generations. 
 Generally the overall structure of the code, and all the initial drafts have been written manually, and Copilot has sometimes been used to debug or restructure.
 
 Claude has been used to better understand the methods and theory used in the exercises. It has helped get a better overview of the meaning behind the methods and the usecases.
+
+We have also prompted both Claude and Copilot to help us understand, the data found e.g. in the "CYLINDER_ALL.mat" file. They have been used to get an understanding of what kind of data the different exercises are based on, so that we could understand the meaning behind the analysis we performed.
+
 It has not written any text that appears in the exercises, however it has been used as a sparing partner, to better understand the theory.
+
+
 
